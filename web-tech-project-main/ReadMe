@@ -1,0 +1,4 @@
+Open this folder in Command Prompt.
+Run this command: "npm install"
+Then this: "node server.js"
+Your project will now be running on "http://localhost:3000"

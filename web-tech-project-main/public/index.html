@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <a href="#" class="logo">YUZAARSIF</a>
+
+        <ul class="navlist">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#aboutus">About Us</a></li>
+            <li><a href="#ourcollection">Our collection</a></li>
+            <li><a href="#contact">Contact </a></li>
+
+        </ul>
+
+        <div class="navright">
+            <a href="#" class="btn"> <i class='bx bx-search'></i> </i>Search</a>
+            <div class="cart-wrapper" id="carticon">
+                <div class="bx bx-cart" ></div>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="bx bx-menu" id="menuicon"></div>
+        </div>
+    </header>
+
+    <!-- SHOPPING CART -->
+    <div class="cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span class="cart-close">&times;</span>
+        </div>
+
+        <div class="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">Total: $0</div>
+            <a href="checkout.html">
+                <button class="checkout-btn">Checkout</button>
+            </a>
+        </div>
+    </div>
+
+    <div class="cart-overlay"></div>
+
+    <main>
+        <!-- Hero section -->
+        <div class="Hero" id="home">
+            <div class="Hero_descr" id="home">
+                <h1>A Symphony <br>of Scents</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet placeat error voluptatum animi magnam
+                    ipsam enim? Quo vero at placeat fugiat, omnis consequuntur unde exercitationem recusandae
+                    praesentium, velit quam tempore.</p>
+            </div>
+            <div class="prod_slider">
+                <div class="slider">
+                    <div class="slides">
+                        <div class="slide active">
+                            <img src="images/perfume1.png">
+                        </div>
+                        <div class="slide">
+                            <img src="images/perfume2.png">
+                        </div>
+                        <div class="slide">
+                            <img src="images/perfume3.png">
+                        </div>
+                    </div>
+
+                    <!-- Arrows -->
+                    <div class="arrow prev">&#10094;</div>
+                    <div class="arrow next">&#10095;</div>
+
+                    <!-- Dots -->
+                    <div class="dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Divider  Section-->
+        <div class="stats">
+            <div class="stat">
+                <h2>140+</h2>
+                <p>Products Available</p>
+            </div>
+
+            <div class="stat">
+                <h2>1M+</h2>
+                <p>Sales Already</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="stat">
+                <h2>80+</h2>
+                <p>Industrial Franchises</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="stat">
+                <h2>1.01m</h2>
+                <p>Connections</p>
+            </div>
+        </div>
+
+
+        <!-- About Us Section -->
+        <section class="about-section" id="aboutus">
+            <div class="section-content">
+                <div class="about-image-wrapper">
+                    <img src="images/about-image.jpg" alt="About" class="about-image">
+                </div>
+                <div class="about-details">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="sub-heading">A name of qaulity</p>
+                    <p class="text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui neque eius unde
+                        necessitatibus quod maxime, ullam quasi dicta repellat ducimus!
+                    </p>
+                    <div class="social-link-list">
+                        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our collection -->
+        <section class="our-collection" id="ourcollection">
+            <h2>Our Collection</h2>
+
+            <!-- PRODUCT CARDS -->
+            <div class="products">
+                <div class="product-card">
+                    <img src="neelofa perf-cutout.png">
+                    <div class="product-desc">
+                        <h3>White Musk by J.</h3>
+                        <p>$49.99</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/perfume1.png">
+                    <div class="product-desc">
+                        <h3>Dior Sauvage 300ml</h3>
+                        <p>$65</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/perfume2.png">
+                    <div class="product-desc">
+                        <h3>Chanel N5 290ml</h3>
+                        <p>$65.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/perfume3.png">
+                    <div class="product-desc">
+                        <h3>Chance Chanel 300ml</h3>
+                        <p>$99.99</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/perfume4.png">
+                    <div class="product-desc">
+                        <h3>Amouage 250ml eau de parfum</h3>
+                        <p>$50.01</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+            <div class="section-content contact-content">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="contact-text">
+                        Have a question or want to work with us?
+                        Feel free to reach out anytime.
+                    </p>
+
+                    <div class="contact-details">
+                        <p><i class="fa-solid fa-phone"></i> +92 328 2389063</p>
+                        <p><i class="fa-solid fa-envelope"></i> info@YUZAARSIF.com</p>
+                        <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content section-content">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <h2>YUZAARSIF</h2>
+                    <p>A Symphony of Scents. Premium fragrances for every moment.</p>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 YUZAARSIF. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+
+    </main>
+
+    <script src="func.js"></script>
+
+
+</body>
+
+
+
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="cart.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<section class="checkout">
+  <h2>Checkout</h2>
+
+  <form id="checkoutForm">
+    <label>Name</label>
+    <input type="text" id="name" required>
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" required>
+
+    <label>Address</label>
+    <textarea id="address" required></textarea>
+
+    <h3>Your Order</h3>
+    <div id="order-items"></div>
+
+    <p class="order-total">Total: $<span id="order-total">0</span></p>
+
+    <button type="submit">Confirm Order</button>
+  </form>
+</section>
+
+<script src="checkout.js"></script>
+</body>
+</html>
